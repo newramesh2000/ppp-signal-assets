@@ -1,43 +1,131 @@
-# Deal Signal: house standard (approved 10 Nov 2026)
+# PPP Architecture Series: house standard v2 (approved by Ramesh, 29 Nov 2026)
 
-Approved sample: images/2026/11/2026-11-10-sabic-hospital.png (built from template/deal-signal-template.html).
+v1 (10 Nov 2026) made one Deal Signal a day. v2 makes two posts a day with different jobs. Each post uses a different format and design, so no two look alike. Posts are built to spread without Ramesh online.
 
-## Image (1080 x 1350 PNG)
-Keep the template's frame, colours, fonts (Lora headings, Inter body), masthead, footer and evidence codes exactly. Only the content changes.
-1. Masthead: "PPP ARCHITECTURE SERIES" + "DEAL SIGNAL · <COUNTRY CODE> · <SECTOR>".
-2. Kicker: project name · city/country.
-3. Headline: one testable claim, two lines max, second line italic teal.
-4. Sub-line: scale · contract model and term · latest dated stage.
-5. Hero visual: ONE mechanism. Pick the form that fits the lens: number decoder (template ladder), capital stack, procurement clock/timeline, or risk split. Same colour ramp as the template.
-6. "The lender question" box (one question) and "Not yet disclosed" box (4-6 gaps).
-7. Footer: dated sources; V = official notice or regulatory filing, R = reputable press, E = author arithmetic with method; "Not investment advice."; "Ramesh Radhakrishnaraja, FCA".
-Render with: node template/render.js <file.html> <file.png>  (must print OK), then view the PNG before upload.
+## 1. Two slots a day
+| Slot | Time (Asia/Riyadh) | Post | Job |
+|---|---|---|---|
+| A | 11:00 | Deal Signal: one deal, one mechanism | Credibility |
+| B | 13:00 | Turning Point: one dated market shift and who wins or loses | Reach, profile visits, consulting enquiries |
 
-## Hook standard (set by Ramesh, 27 Nov 2026)
-Model post: Taweelah C IPP, Abu Dhabi, published 25 Nov 2026 (images/2026/11/2026-11-25-taweelah-c.png; https://linkedin.com/feed/update/urn:li:share:7531266302275969024). It went viral. Every Deal Signal now uses its hook pattern: one named player, two numbers that contradict each other, and what that split means for the money.
-- Image headline: two short, parallel sentences that set one number against another for the same named player, at most two lines. Line 1 is the expected fact ("TAQA owns 60%."). Line 2, in italic teal, is the contradiction ("It runs only 40%.").
-- Caption line 1: the contrast in one plain sentence, naming the player and both numbers ("TAQA owns 60% of Abu Dhabi's Taweelah C plant, but only 40% of the company that runs it."). No icon on line 1.
-- Caption line 2: "🔑 " + one short sentence saying who gets which cash or carries which risk because of the split ("Dividends and operating fees go to different hands.") + " 👇".
-- Good contrasts to look for: equity vs O&M or EPC share, headline value vs cash, debt vs equity, award date vs cash date, capacity vs payment, owner vs operator, public vs private share.
-- Both numbers must be [V] or [R], or an [E] figure built from them that the hero visual shows. The contradiction must be stated by the sources, not inferred. No hype words, no question in the hook, no claim the sources do not support. The evidence rules still win: if no true contrast exists, use the plainest true version.
-- The rest of the caption keeps the Taweelah C order: facts with icons, "Decode it", "Why it matters", "Not yet public", one question, three hashtags, "Soli Deo Gloria".
+- Each slot passes or fails on its own. If only one passes the evidence rules, publish only that one. If neither passes, publish nothing and tell Ramesh why.
+- A and B must cover different projects and different countries on the same day.
+- Geography over a rolling 14 posts: about 60% Saudi/GCC. The rest is UAE, wider Middle East and global stories with a clear Saudi or Gulf read-across.
 
-## Caption
-Hook per the hook standard above, then a blank line. Icon at the start of every line. Facts, then "Decode it" or the mechanism, then why it matters to lenders/sponsors, then what is not public. One question to the audience. Exactly three hashtags (#PPP #Vision2030 #ProjectFinance unless the deal is outside the Gulf, then swap #Vision2030 for the country or sector tag). Close with "Soli Deo Gloria". Under 1,300 characters.
+## 2. Truth and evidence rules (unchanged, they always win)
+- Every fact is confirmed by two independent organisations, fetched that day. Nothing comes from memory.
+- Every number is tagged V (official notice or filing), R (reputable press) or E (author arithmetic, method shown, checked in Python).
+- Fail closed: if a fact can't be confirmed, it isn't posted.
+- "Hot" or "sensitive" means a sharp, evidence-backed view that the market has not priced. It never means speculation, rumour, or claims about individuals' conduct.
+  - No politics, religion or personal attacks.
+  - No predictions presented as facts. Label every view as a view.
+- Employer firewall: Sharakat/SWPC water assets (reservoirs, IWPs, ISTPs, water transmission) get facts only. No verdict, no lender question, no winners/losers. Prefer other topics.
 
-## First comment
-"Sources" then each source: publisher, what it confirms, date, full URL. Then the [E] arithmetic written out. End with "Not investment advice."
+## 3. Turning Point engine (slot B)
+Every Turning Point starts from a dated trigger inside the last 30 days. Trigger families:
+1. **Fiscal:** Saudi/GCC budget lines, PIF reprioritisation, NCP pipeline targets against deals actually closed.
+2. **Money:** rates and SAIBOR, bank liquidity and lending appetite, sukuk and refinancing waves, lenders arriving or leaving (ECAs, DFIs, Asian and Islamic banks).
+3. **Rules:** PPP law and procurement rules, new contract templates, cancellations and re-tenders, regulator decisions.
+4. **Market structure:** sponsor exits, consortium splits, new types of bidder, M&A of project companies, concentration of awards.
+5. **Distress:** terminations, delays, disputes, guarantees and contingent liabilities called or tested.
+6. **Global shock with Gulf read-across:** an event in the UK, Brazil, India, Africa or Asia that predicts a Gulf risk or opportunity.
 
-## Evidence rules
-- Every fact confirmed by two independent organisations (e.g. ministry + press, or regulator + listed-company filing). Fetch them on the day; never rely on memory.
-- Every number carries V, R or E. No figure without a source or a stated method.
-- If two independent sources cannot be confirmed, do not post that day. Fail closed.
+Logic for every Turning Point (the order of ideas is fixed, the layout is not):
+1. **The shift.** One sentence with one sourced number.
+2. **What changed.** Dated and sourced.
+3. **Who wins and who loses.** Sponsor, lender, government, contractor, operator.
+4. **What to watch next.** A dated event that will confirm or kill the shift.
+5. **One question** that invites experts to disagree.
 
-## Selection
-- Source pool: the Global PPP Intelligence sheet (DEAL_REGISTER, PRIORITY_BOARD, CHANGE_EVENTS, SOURCE_EVIDENCE, EDITORIAL_QUEUE), plus fresh dated news on those projects.
-- Geography mix: about 60% Saudi/GCC, the rest UAE, Middle East and global deals with a Saudi lesson.
-- No project or angle repeated within the last 30 posts (check PUBLICATION_LOG).
-- Employer firewall: Sharakat/SWPC water assets (reservoirs, IWPs, ISTPs, transmission) are facts-only with no verdict or lender question; prefer other deals.
+## 4. Format library: rotate every post
+| ID | Format | Best for |
+|---|---|---|
+| F01 | Number decoder ladder | Headline value vs real cash |
+| F02 | One-number card (built to be reshared) | A single shocking, sourced number |
+| F03 | Myth vs reality split | Correcting a market assumption |
+| F04 | Winners / losers board | Turning Points |
+| F05 | Scoreboard / league table | Rankings, pipelines, sponsor shares |
+| F06 | Timeline / contract clock | Dates, delays, tenors |
+| F07 | Capital stack | Who funds it |
+| F08 | Then vs now shift | Rule or market changes |
+| F09 | Follow the cash / risk flow | Who pays whom, who is last in line |
+| F10 | Swipe carousel, 4–7 pages (LinkedIn PDF carousel) | One idea explained step by step |
+| P1 | Native LinkedIn poll, no image | One sharp dilemma with 2–4 answers; sources go in the first comment |
+| T1 | Text-only hot take, no image | A strong argument in plain words |
 
-## Release
-Image to images/YYYY/MM/ in this repo; Metricool brand 7080378, LinkedIn only, 11:00 Asia/Riyadh, autoPublish true, draft false, first comment set.
+Rotation rules:
+- Never use the same format twice in a row in the same slot.
+- Never use a format used in the last 7 posts in that slot.
+- Use at most 1 poll and 1 text-only post per 7 days in each slot.
+- At least 1 carousel per week, across the two slots.
+- Themes `t-cream`, `t-night`, `t-sand` and `t-paper` also rotate. Never use the same theme on A and B on the same day.
+- Within each layout, vary the headline style, hero composition and hook pattern, so posts never feel templated.
+
+Layout files: `template/layouts/F01..F10*.html`, generated by `template/layouts/build_layouts.py`.
+
+## 5. The fixed signature strip (the only fixed design element)
+Every image keeps the `.foot` strip unchanged:
+- Dated sources with V/R/E codes, and "Not investment advice." These are the only text that changes.
+- "PPP ARCHITECTURE SERIES" in small capitals.
+- "Ramesh Radhakrishnaraja, FCA" and "PPP & project finance".
+
+On polls and text-only posts, the caption's last lines carry the same identity instead. Everything else may change.
+
+Image rules:
+- 1080 x 1350 PNG.
+- Render with `node template/render.js <html> <png>`. It must print OK.
+- Read the PNG before upload. Nothing may be clipped, no word may break across lines, and every number must match the caption.
+- Delete the working `.html` file before committing.
+
+## 6. Hooks
+- Line 1 is the contrast or the shift in one plain sentence, with a named player and a number. It has no icon.
+- Line 2 is "🔑 " + who gets which cash or carries which risk + " 👇".
+- Good contrasts:
+  - equity vs O&M share
+  - headline vs cash
+  - debt vs equity
+  - award date vs cash date
+  - capacity vs payment
+  - owner vs operator
+  - target vs actual
+  - old rule vs new rule
+- No hype words. No question in the hook. No claim the sources don't state.
+- Turning Points may open with "This changed on <date>:" or a "then vs now" pair.
+
+## 7. Built to spread without Ramesh online
+- **Tagging:** when a source names an organisation, @mention its LinkedIn page if Metricool's mention syntax is confirmed to work (status: UNTESTED). Until it is confirmed, write the names plainly. Never write a raw "@" that will not link. Mention at most 3 organisations per post. Never tag people.
+- **Reshare-ready:** every image must make sense alone if screenshotted. Put the claim, the key number and the signature strip on the image itself.
+- **Polls:** ask a real dilemma that practitioners answer with conviction, for example "Who should carry the risk of X?". Never ask a quiz question with a factual answer.
+- **Carousels:** page 1 is the hook. Each later page holds one idea and one number. The last page is "What to watch" plus the identity line.
+- **Comment magnet:** end with one question addressed to a named group, such as lenders, sponsors, procurers or contractors.
+- **Profile pull:** the last line before the hashtags rotates between short, plain lines such as:
+  - "Follow for one PPP signal a day."
+  - "More deal mechanics on my profile."
+  - "I map PPP risk for sponsors and lenders."
+
+  Use one of them, never more. Never use a hard sales pitch.
+
+## 8. Caption and first comment
+- Icon at the start of every line after line 1. Exactly three hashtags: #PPP, then #Vision2030 for Gulf stories or a country/sector tag for others, then #ProjectFinance or a topic tag.
+- "Soli Deo Gloria" is the last line. The caption must be under 1,300 characters, counted in Python.
+- First comment:
+  - "Sources", then for each source: publisher, what it confirms, date and full URL.
+  - Then the [E] arithmetic.
+  - Then "Not investment advice."
+
+## 9. Logging and learning
+- PUBLICATION_LOG Post_ID: `DS-YYYYMMDD` for slot A and `TP-YYYYMMDD` for slot B.
+- The Version column records the slot, the format ID and the theme, for example "Deal Signal v2 · F07 · t-cream" or "Turning Point v1 · F04 · t-night · trigger: Money".
+- **Every Sunday:**
+  - Pull Metricool LinkedIn post metrics for the last 14 days: impressions, unique impressions, reactions, comments not counting our own first comment, and shares.
+  - Rank formats, themes, trigger families and geographies by median impressions.
+  - Write a one-line lesson into the Learning column of that week's rows.
+  - Send Ramesh a 5-line summary.
+  - Shift next week's mix towards what wins, keeping the rotation rules.
+
+## 10. Release
+- Images go to `images/YYYY/MM/` in this repo.
+- Metricool brand 7080378, LinkedIn only. Slot A at 11:00 and slot B at 13:00 Asia/Riyadh.
+- autoPublish true and draft false, with the first comment set.
+- Carousels: multiple PNG URLs in media, with linkedinData publishImagesAsPDF true and a documentTitle.
+- Polls: linkedinData type "poll" with a question, 2–4 options and duration THREE_DAYS. No media.
