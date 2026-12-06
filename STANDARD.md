@@ -123,7 +123,23 @@ Image rules:
   - Send Ramesh a 5-line summary.
   - Shift next week's mix towards what wins, keeping the rotation rules.
 
-## 10. Release
+## 10. Bottlenecks: reach Ramesh, never trade down quality (added 6 Dec 2026 at Ramesh's request)
+- Ramesh's standing instruction: any bottleneck is raised with him so it can be resolved together. Quality of output comes before publishing on time.
+- A bottleneck is anything that blocks the run or would force a weaker post, for example:
+  - a tool or connector failing (Sheets, Metricool, GitHub, fetch);
+  - an access or permission error;
+  - a key source that can't be fetched, leaving a fact with only one source;
+  - a rule conflict (rotation, firewall, geography mix);
+  - a recurring problem in the data.
+- Never work around a bottleneck by lowering the standard, for example by dropping to one source, using a figure from memory, or quietly changing a rule.
+- Send Ramesh a notification as soon as the bottleneck is found, not only in the end-of-run summary. Cover four things:
+  1. what is blocked;
+  2. what it affects today;
+  3. what is needed from him;
+  4. the fix proposed.
+- A bottleneck that repeats across runs is raised every run until it is resolved, with the number of days it has been open.
+
+## 11. Release
 - Images go to `images/YYYY/MM/` in this repo.
 - Metricool brand 7080378, LinkedIn only. Slot A at 11:00 and slot B at 13:00 Asia/Riyadh.
 - autoPublish true and draft false, with the first comment set.
