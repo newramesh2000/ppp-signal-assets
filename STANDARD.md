@@ -112,7 +112,7 @@ Image rules:
 
 ## 8. Caption and first comment
 - Icon at the start of every line after line 1. Exactly three hashtags: #PPP, then #Vision2030 for Gulf stories or a country/sector tag for others, then #ProjectFinance or a topic tag.
-- "Soli Deo Gloria" is the last line. The caption must be under 1,300 characters, counted in Python.
+- "Radhakrishnaraja Ramesh" is the last line of every post (changed 15 Dec 2026 at Ramesh's request; it replaces the earlier sign-off). The caption must be under 1,300 characters, counted in Python.
 - First comment:
   - "Sources", then for each source: publisher, what it confirms, date and full URL.
   - Then the [E] arithmetic.
