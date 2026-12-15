@@ -97,7 +97,12 @@ Image rules:
 - **Reshare-ready:** every image must make sense alone if screenshotted. Put the claim, the key number and the signature strip on the image itself.
 - **Polls:** ask a real dilemma that practitioners answer with conviction, for example "Who should carry the risk of X?". Never ask a quiz question with a factual answer.
 - **Carousels:** page 1 is the hook. Each later page holds one idea and one number. The last page is "What to watch" plus the identity line.
-- **Comment magnet:** end with one question addressed to a named group, such as lenders, sponsors, procurers or contractors.
+- **Comment magnet (first-question hook, added 15 Dec 2026 at Ramesh's request):** end with one question to a named group, such as lenders, sponsors, procurers or contractors, that puts the reader in the decision seat and draws out the question they would ask. Then give Ramesh's own answer in one short line starting "Mine:", so there is something to agree with or challenge.
+  - Pattern: "❓ Lenders: what is the first question you would ask <party> before <decision>? Mine: <one specific risk>."
+  - Build it on a gap the sources really leave open. Vary the wording and the decision from post to post.
+  - Never write "comment below", "comment YES", "agree?", "tag someone" or offer a file in return for a comment. LinkedIn said on 12 Mar 2026 that it is reducing engagement bait.
+  - The invitation to ask Ramesh goes in the first comment, not the caption (section 8).
+  - Add "hook: first-question" to the Version column. On Sundays, compare comments (not counting ours) and impressions with earlier posts. Do not claim it raises reach until our own data shows it.
 - **Profile pull:** the last line before the hashtags rotates between short, plain lines such as:
   - "Follow for one PPP signal a day."
   - "More deal mechanics on my profile."
@@ -111,6 +116,7 @@ Image rules:
 - First comment:
   - "Sources", then for each source: publisher, what it confirms, date and full URL.
   - Then the [E] arithmetic.
+  - Then one line: "Questions on the numbers or the structure are welcome here."
   - Then "Not investment advice."
 
 ## 9. Logging and learning
