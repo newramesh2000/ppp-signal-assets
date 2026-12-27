@@ -170,3 +170,9 @@ Rules from 27 Dec 2026:
 4. **Comment magnet:** keep the first-question hook, but make the question answerable in one line: a choice between two named options, or a number. Keep "Mine:".
 5. **Sunday review:** also rank by whether the hook named a major organisation, by sector, and by geography, and report reactions per post alongside impressions.
 6. **Owner engagement (Ramesh, about 15 minutes, optional):** the account averages under 1 reaction a post, so early engagement is the biggest lever left. When Ramesh can: reply to every outside comment within 2 hours of posting, and comment on 2–3 posts from the organisations in that day's story before 11:00. The routine never comments, reacts or reshares on his behalf.
+
+## 13. Time test for slot B (approved by Ramesh 27 Dec 2026)
+- From 28 Dec 2026 to 10 Jan 2027, both dates included, slot B publishes at **17:00 Asia/Riyadh**, not 13:00. This section overrides every 13:00 and 12:45 reference in this file and in the task prompt for those dates.
+- Use T17:00:00 in date and publicationDate, and 17:00 in Published_At. The already-scheduled check for slot B covers today at 17:00 (or 13:00). The cut-off to skip slot B is 16:45.
+- Slot A stays at 11:00.
+- On the 11 Jan 2027 run: compare slot B median impressions for posts of 28 Dec to 10 Jan with the 13:00 baseline of 131, and send Ramesh the result with the number of posts counted. From 11 Jan slot B returns to 13:00 unless Ramesh has said to keep 17:00.
